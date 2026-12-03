@@ -224,6 +224,12 @@
       "path": "orcamentostabile",
       "repo": "luanacaper/orcamento-stabile",
       "nome": "Orçamento nova fase Stabile"
+    },
+    {
+      "host": "site",
+      "path": "numa-presentes-moda-e-beleza",
+      "repo": "luanacaper/numa-presentes",
+      "nome": "Nüma · presentes 3D moda e beleza"
     }
   ],
   "atalhos": [
