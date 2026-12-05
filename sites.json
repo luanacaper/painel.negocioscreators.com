@@ -230,6 +230,12 @@
       "path": "numa-presentes-moda-e-beleza",
       "repo": "luanacaper/numa-presentes",
       "nome": "Nüma · presentes 3D moda e beleza"
+    },
+    {
+      "host": "site",
+      "path": "studio-criativos",
+      "repo": "luanacaper/studio-criativos",
+      "nome": "Studio Criativos (editor de carrosséis, com login)"
     }
   ],
   "atalhos": [
