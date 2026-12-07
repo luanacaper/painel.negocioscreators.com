@@ -55,6 +55,12 @@
     },
     {
       "host": "site",
+      "path": "luanacaper/stories",
+      "repo": "luanacaper/stories",
+      "nome": "Stories da semana (gerador + calendário)"
+    },
+    {
+      "host": "site",
       "path": "luanacaper/thais-farm",
       "repo": "luanacaper/thais-farm",
       "nome": "Thaís Farm Rio · gerador de link"
