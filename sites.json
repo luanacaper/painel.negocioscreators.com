@@ -242,6 +242,12 @@
       "path": "studio-criativos",
       "repo": "luanacaper/studio-criativos",
       "nome": "Studio Criativos (editor de carrosséis, com login)"
+    },
+    {
+      "host": "site",
+      "path": "luhcaper-post-prompt-muso",
+      "repo": "luanacaper/luhcaper-post-prompt-muso",
+      "nome": "Luh Caper · prompt do muso (post)"
     }
   ],
   "atalhos": [
