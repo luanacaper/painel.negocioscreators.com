@@ -248,6 +248,12 @@
       "path": "luhcaper-post-prompt-muso",
       "repo": "luanacaper/luhcaper-post-prompt-muso",
       "nome": "Luh Caper · prompt do muso (post)"
+    },
+    {
+      "host": "painel",
+      "path": "aprovacao",
+      "repo": "Negocios-creators/aprovacao",
+      "nome": "Aprovação de criativos"
     }
   ],
   "atalhos": [
