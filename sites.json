@@ -181,6 +181,12 @@
     },
     {
       "host": "painel",
+      "path": "planner",
+      "repo": "luanacaper/planner-2027",
+      "nome": "Meu planner 2027"
+    },
+    {
+      "host": "painel",
       "path": "creatorsaime",
       "repo": "pousadaaime/aime-criadores",
       "nome": "Creators Aimê"
